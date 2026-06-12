@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Gargi ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+
+<!-- Fairy Lights -->
+<div class="fairy-lights">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+
+<!-- Music -->
+<audio id="music">
+    <source src="music/gargi-sunshine-bond.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Progress Bar -->
+<div class="progress">
+    <div id="bar"></div>
+</div>
+
+<!-- PAGE 1 -->
+<section id="page1" class="page active">
+
+<div class="gift-container">
+
+<div class="gift-box">
+🎁
+</div>
+
+<h1>Happy Birthday Gargi 🎂</h1>
+
+<p>A special surprise is waiting for you 💖</p>
+
+<button onclick="startSurprise()">
+Open Gift ✨
+</button>
+<div id="countdown"></div>
+</div>
+
+</section>
+
+
+<!-- PAGE 2 -->
+<section id="page2" class="page">
+
+    <h2>💖 Dear Gargi</h2>
+
+    <p>
+        Today is all about celebrating the wonderful person you are.
+    </p>
+
+    <button onclick="nextPage()">
+        Next ➜
+    </button>
+
+</section>
+
+<!-- PAGE 3 -->
+<section id="page3" class="page">
+
+    <h2>🎈 Birthday Balloons</h2>
+
+    <div id="balloons"></div>
+
+    <button onclick="nextPage()">
+        Next ➜
+    </button>
+
+</section>
+
+<!-- PHOTO 1 -->
+<section id="page4" class="page photo-page">
+
+    <img src="img/img1.jpeg">
+
+    <p>
+        Some people make life brighter just by being in it. 💖
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- PHOTO 2 -->
+<section id="page5" class="page photo-page">
+
+    <img src="img/img2.jpeg">
+
+    <p>
+        Distance means so little when someone means so much. 🌷
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- PHOTO 3 -->
+<section id="page6" class="page photo-page">
+
+    <img src="img/img3.jpeg">
+
+    <p>
+        You are truly special. ✨
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- PHOTO 4 -->
+<section id="page7" class="page photo-page">
+
+    <img src="img/img4.jpeg">
+
+    <p>
+        Your smile deserves a thousand celebrations. 🎂
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- PHOTO 5 -->
+<section id="page8" class="page photo-page">
+
+    <img src="img/img5.jpeg">
+
+    <p>
+        Kindness looks beautiful on you. 💕
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- PHOTO 6 -->
+<section id="page9" class="page photo-page">
+
+    <img src="img/img6.jpeg">
+
+    <p>
+        You make ordinary days special. 🌸
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- PHOTO 7 -->
+<section id="page10" class="page photo-page">
+
+    <img src="img/img7.jpeg">
+
+    <p>
+        Your positivity is inspiring. ☀️
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- PHOTO 8 -->
+<section id="page11" class="page photo-page">
+
+    <img src="img/img8.jpeg">
+
+    <p>
+        A beautiful soul deserves a beautiful life. 💖
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- PHOTO 9 -->
+<section id="page12" class="page photo-page">
+
+    <img src="img/img9.jpeg">
+
+    <p>
+        Keep shining, Gargi. ✨
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- PHOTO 10 -->
+<section id="page13" class="page photo-page">
+
+    <img src="img/img10.jpeg">
+
+    <p>
+        Today is your day! 🎉
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+
+</section>
+
+<!-- LETTER PAGE -->
+<section id="page14" class="page">
+
+    <h2>💌 A Letter For You</h2>
+
+    <p id="letter"></p>
+
+    <button onclick="nextPage()">
+        Next ➜
+    </button>
+
+</section>
+
+<!-- THINGS I LIKE -->
+<section id="page15" class="page">
+
+    <h2>🌷 Things I Like About You</h2>
+
+    <ul>
+
+        <li>💕 Your Kindness</li>
+
+        <li>😊 Your Smile</li>
+
+        <li>✨ Your Positivity</li>
+
+        <li>🌸 Your Caring Nature</li>
+
+    </ul>
+
+    <button onclick="nextPage()">
+        Next ➜
+    </button>
+
+</section>
+
+<!-- FINAL PAGE -->
+<!-- FINAL PAGE -->
+<section id="page16" class="page">
+
+    <div class="cake">
+        🎂
+    </div>
+
+    <h1>
+        Happy Birthday Gargi ❤️
+    </h1>
+
+    <p>
+        May all your dreams come true ✨
+    </p>
+
+    <div class="final-card">
+
+        Thank you for being such a wonderful
+        part of my life. 💖
+
+        <br><br>
+
+        May your smile always stay bright,
+        your dreams come true,
+        and happiness follow you
+        wherever you go. ✨
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
